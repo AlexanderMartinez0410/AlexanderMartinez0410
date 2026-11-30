@@ -36,10 +36,10 @@ Graduado como **Tecnólogo Superior en Desarrollo de Software** *(Registro Ofici
 | 📊 Métrica en Vivo | Registro Actual | Estado Operativo |
 | :--- | :--- | :--- |
 | 🟢 **Disponibilidad Laboral** | `Disponible // Remoto (UTC-5)` | Full-Time / Consultoría B2B |
-| 📦 **Repositorios Públicos** | `22 repositorios` | Activo & Código Abierto |
+| 📦 **Repositorios Públicos** | `6 repositorios` | Activo & Código Abierto |
 | ⭐ **Estrellas en Proyectos** | `0 estrellas` | En constante contribución |
 | 🕒 **Zona Horaria Activa** | `America/Guayaquil (UTC-5)` | Ecuador (Horario Comercial) |
-| ⚡ **Última Telemetría** | `29 nov 2026, 15:15 (UTC-5)` | *Automated via GitHub Actions* |
+| ⚡ **Última Telemetría** | `30 nov 2026, 02:34 (UTC-5)` | *Automated via GitHub Actions* |
 <!-- REALTIME_STATS:END -->
 
 ### 🔥 Actividad Pública Reciente en GitHub
